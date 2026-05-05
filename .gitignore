@@ -1,0 +1,18 @@
+# Solo sincronizar chunks comprimidos, nunca la DB
+engram.db
+engram.db-shm
+engram.db-wal
+
+# Backups locales accidentales
+*-backup.json
+engram-export.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
